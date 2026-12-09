@@ -169,8 +169,10 @@ The confirmed plan keeps key result charts and mean/sample-SD calculations in Ex
 
 **Week 3 results.** Member A completed the remaining ResNet-20 flip seeds. The test errors for seeds 42, 43, and 44 are 10.23%, 10.58%, and 10.36%. Member B completed ResNet-32 flip seeds 43 and 44, and Member C completed the no-flip extension. [Week 3 baseline record](docs/week3_status.md) · [Excel results and chart](docs/results/week3/baseline_results.xlsx)
 
+**Week 3, Member C.** Liang Linlin (2260032082) completed the ResNet-20 experiment with horizontal flipping disabled across seeds 42, 43, and 44. She archived the run logs and compared the results with Member A’s baseline. [Extension experiment record](docs/week3_c_status.md) · [Seed 42 logs](docs/results/week2/resnet20-no-flip-seed42/) · [Seed 43 logs](docs/results/week3/resnet20-no-flip-seed43/) · [Seed 44 logs](docs/results/week3/resnet20-no-flip-seed44/)
+
 **Week 4, Member A.** SuSiying (2260032041) completed the English introduction, reproduction scope, setup, in-body deviation table, and six background and methods slides. The slides cover the paper background, architecture, data, and training protocol. [A report sections](docs/week4_a_report.md) · [A progress and evidence review](docs/week4_a_status.md) · [A slides](docs/slides/week4_a_background_methods.pptx)
 
 **Week 4, Member B.** Liu Yanze (2260031728) integrated the depth results from the archived runs. The paired gaps were 0.45, 0.63, and 0.22 pp. The final English results and discrepancy analysis documents the absolute and relative benchmark gaps and links to the run logs. [Week 4 analysis record](docs/week4_status.md) · [Paired CSV](docs/results/week4/depth_comparison.csv) · [B report section](docs/final_b_results_analysis.md)
 
-**Week 4, Member C.** Liang Linlin (2260032082) prepared the extension and conclusion slides, covering the flip comparison and its limitations. The separate C slides are an earlier draft. Please refer to the combined group presentation for the final version. [Group presentation](docs/slides/ResNet%20Group4.pptx)
+**Week 5, Member C.** Liang Linlin assembled and added the combined group presentation, including her extension and conclusion slides. [Group presentation](docs/slides/ResNet%20Group4.pptx)
