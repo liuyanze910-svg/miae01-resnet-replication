@@ -173,4 +173,4 @@ The confirmed plan keeps key result charts and mean/sample-SD calculations in Ex
 
 **Week 4, Member B.** Liu Yanze (2260031728) integrated the depth results from the archived runs. The paired gaps were 0.45, 0.63, and 0.22 pp. The final English results and discrepancy analysis documents the absolute and relative benchmark gaps and links to the run logs. [Week 4 analysis record](docs/week4_status.md) · [Paired CSV](docs/results/week4/depth_comparison.csv) · [B report section](docs/final_b_results_analysis.md)
 
-**Week 4, Member C.** Liang Linlin (2260032082) prepared the extension and conclusion slides, covering the flip comparison and its limitations. The combined group presentation is now in the repository. [C slides](docs/slides/week4_c_extension_conclusion.pptx) · [Group presentation](docs/slides/ResNet%20Group4.pptx)
+**Week 4, Member C.** Liang Linlin (2260032082) prepared the extension and conclusion slides, covering the flip comparison and its limitations. The separate C slides are an earlier draft. Please refer to the combined group presentation for the final version. [Group presentation](docs/slides/ResNet%20Group4.pptx)
